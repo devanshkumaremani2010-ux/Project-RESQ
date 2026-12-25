@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Project ResQ</string>
+    <string name="disclaimer_banner">Concept &amp; simulation portal only — not a certified medical device. Proprietary implementation details are intentionally abstracted.</string>
+    <string name="brand_project">PROJECT RESQ</string>
+    <string name="brand_product">ZeroSeconds</string>
+    <string name="brand_tagline">Sternal-mounted wearable defibrillator for bystander-independent cardiac arrest response.</string>
+    <string name="status_online">Online</string>
+    <string name="status_offline">Offline</string>
+    <string name="nav_overview">Overview</string>
+    <string name="nav_paper">Paper</string>
+    <string name="nav_simulator">Simulator</string>
+    <string name="nav_diagrams">Diagrams</string>
+    <string name="nav_critique">Critique</string>
+    <string name="nav_collaborate">Collaborate</string>
+    <string name="sim_pipeline_note">Executed entirely on-body — connectivity is only used for the parallel EMS-alert function.</string>
+    <string name="diagram_withheld_notice">Implementation details withheld — available upon formal collaboration.</string>
+    <string name="action_search">Global Search</string>
+    <string name="action_toggle_theme">Toggle dark mode</string>
+    <string name="action_copy_citation">Copy Citation</string>
+    <string name="action_print_pdf">Print / Save PDF</string>
+    <string name="action_export_json">Export JSON</string>
+    <string name="action_export_md">Export .md</string>
+    <string name="action_open_email">Open in Email</string>
+</resources>

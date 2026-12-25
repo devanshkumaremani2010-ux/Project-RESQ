@@ -1,0 +1,6 @@
+{
+  "name": "Project ResQ",
+  "description": "ZeroSeconds concept paper, interactive simulation sandbox, real-time analytics, and open collaboration portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
